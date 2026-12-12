@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-label="Featured projects: Organ Connect, FakeDetect, Estate Connect, Forensic AI, Vacation Jobs, Dyslexi Mate">
+<style>
+
+.panel{fill:#161b22;stroke:#30363d;stroke-width:1.5}
+.track{fill:#30363d}
+.title{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:32px;font-weight:700;fill:#e6edf3}
+.desc{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:18px;fill:#8b949e}
+.repo{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:15px;fill:#8b949e}
+.ghost{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:150px;font-weight:800;text-anchor:end}
+.card{opacity:0;animation:card 30.0s ease-in-out infinite}
+.c0{opacity:1}
+.prog{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:prog 30.0s linear infinite}
+.dot{fill:#30363d;animation-duration:30.0s;animation-iteration-count:infinite}
+@keyframes card{
+ 0%{opacity:0;transform:translateX(36px)}
+ 2.4%{opacity:1;transform:translateX(0)}
+ 14.47%{opacity:1;transform:translateX(0)}
+ 16.67%{opacity:0;transform:translateX(-36px)}
+ 100%{opacity:0;transform:translateX(-36px)}}
+@keyframes prog{0%,2.4%{transform:scaleX(0)}16.67%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+@keyframes dotB{0%,16.66%{fill:#4285F4}16.67%,100%{fill:#30363d}}
+@keyframes dotR{0%,16.66%{fill:#EA4335}16.67%,100%{fill:#30363d}}
+@keyframes dotY{0%,16.66%{fill:#FBBC05}16.67%,100%{fill:#30363d}}
+@keyframes dotG{0%,16.66%{fill:#34A853}16.67%,100%{fill:#30363d}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs></defs>
+<rect class="panel" x="1" y="1" width="878" height="238" rx="18"/>
+<rect class="track" x="64" y="204" width="752" height="3" rx="1.5"/>
+<g class="card c0" style="animation-delay:0.0s">
+<text class="ghost" x="840" y="186" fill="#4285F4" fill-opacity=".12">01</text>
+<rect x="40" y="48" width="5" height="116" rx="2.5" fill="#4285F4"/>
+<text class="title" x="64" y="84">Organ Connect</text>
+<text class="desc" x="64" y="122">Platform connecting organ donors, recipients, doctors &amp; hospitals</text>
+<text class="repo" x="64" y="160">github.com/denmarkdeni/organ_connect</text>
+<rect class="prog" x="64" y="204" width="752" height="3" rx="1.5" fill="#4285F4"/>
+</g>
+<g class="card c1" style="animation-delay:5.0s">
+<text class="ghost" x="840" y="186" fill="#EA4335" fill-opacity=".12">02</text>
+<rect x="40" y="48" width="5" height="116" rx="2.5" fill="#EA4335"/>
+<text class="title" x="64" y="84">FakeDetect</text>
+<text class="desc" x="64" y="122">AI-powered system to identify fake products using seller/product history</text>
+<text class="repo" x="64" y="160">github.com/denmarkdeni/FakeDetect</text>
+<rect class="prog" x="64" y="204" width="752" height="3" rx="1.5" fill="#EA4335"/>
+</g>
+<g class="card c2" style="animation-delay:10.0s">
+<text class="ghost" x="840" y="186" fill="#FBBC05" fill-opacity=".12">03</text>
+<rect x="40" y="48" width="5" height="116" rx="2.5" fill="#FBBC05"/>
+<text class="title" x="64" y="84">Estate Connect</text>
+<text class="desc" x="64" y="122">Real estate ecosystem connecting dealers, engineers &amp; customers</text>
+<text class="repo" x="64" y="160">github.com/denmarkdeni/Estate_Connect</text>
+<rect class="prog" x="64" y="204" width="752" height="3" rx="1.5" fill="#FBBC05"/>
+</g>
+<g class="card c3" style="animation-delay:15.0s">
+<text class="ghost" x="840" y="186" fill="#34A853" fill-opacity=".12">04</text>
+<rect x="40" y="48" width="5" height="116" rx="2.5" fill="#34A853"/>
+<text class="title" x="64" y="84">Forensic AI</text>
+<text class="desc" x="64" y="122">Evidence analysis platform for investigators &amp; analysts</text>
+<text class="repo" x="64" y="160">github.com/denmarkdeni/ForensicAi</text>
+<rect class="prog" x="64" y="204" width="752" height="3" rx="1.5" fill="#34A853"/>
+</g>
+<g class="card c4" style="animation-delay:20.0s">
+<text class="ghost" x="840" y="186" fill="#4285F4" fill-opacity=".12">05</text>
+<rect x="40" y="48" width="5" height="116" rx="2.5" fill="#4285F4"/>
+<text class="title" x="64" y="84">Vacation Jobs</text>
+<text class="desc" x="64" y="122">Micro-job platform for earning in free time</text>
+<text class="repo" x="64" y="160">github.com/denmarkdeni/Vacation_Jobs</text>
+<rect class="prog" x="64" y="204" width="752" height="3" rx="1.5" fill="#4285F4"/>
+</g>
+<g class="card c5" style="animation-delay:25.0s">
+<text class="ghost" x="840" y="186" fill="#EA4335" fill-opacity=".12">06</text>
+<rect x="40" y="48" width="5" height="116" rx="2.5" fill="#EA4335"/>
+<text class="title" x="64" y="84">Dyslexi Mate</text>
+<text class="desc" x="64" y="122">Assistive tool to convert text/PDF for dyslexic students</text>
+<text class="repo" x="64" y="160">github.com/denmarkdeni/DyslexiMate</text>
+<rect class="prog" x="64" y="204" width="752" height="3" rx="1.5" fill="#EA4335"/>
+</g>
+<circle class="dot" cx="395.0" cy="224" r="3.5" style="animation-name:dotB;animation-delay:0.0s"/>
+<circle class="dot" cx="413.0" cy="224" r="3.5" style="animation-name:dotR;animation-delay:5.0s"/>
+<circle class="dot" cx="431.0" cy="224" r="3.5" style="animation-name:dotY;animation-delay:10.0s"/>
+<circle class="dot" cx="449.0" cy="224" r="3.5" style="animation-name:dotG;animation-delay:15.0s"/>
+<circle class="dot" cx="467.0" cy="224" r="3.5" style="animation-name:dotB;animation-delay:20.0s"/>
+<circle class="dot" cx="485.0" cy="224" r="3.5" style="animation-name:dotR;animation-delay:25.0s"/>
+</svg>
